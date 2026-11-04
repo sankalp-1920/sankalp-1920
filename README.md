@@ -69,8 +69,7 @@ skills:
   - Maven
   - SonarQube
 
-$ echo $STATUS
-learning_and_building
+
 
 
 </td>
