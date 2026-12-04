@@ -1,294 +1,93 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:020617,45:12306B,100:00C6FF&section=header&animation=twinkling" width="100%" alt="Header banner"/>
+# Hi, I'm Sankalp Bhagat 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=46&duration=2500&pause=1500&color=00C6FF&center=true&vCenter=true&repeat=false&width=800&height=90&lines=SANKALP+BHAGAT" alt="Sankalp Bhagat"/>
+### MCA Student | Java Full Stack Developer | DevOps Enthusiast
 
-<img src="https://readme-typing-svg.demolab.com?font=Rajdhani&weight=700&size=24&duration=2600&pause=900&color=E2F3FF&center=true&vCenter=true&width=800&height=50&lines=Aspiring+DevOps+Engineer;Java+Full+Stack+Developer;Cloud+%7C+DevOps+%7C+AWS;Docker+%7C+Kubernetes+%7C+Jenkins;Building+and+Automating+Applications" alt="Animated introduction"/>
+Building web applications and learning to automate, deploy, and manage modern software systems.
 
-<br/>
-
-<img src="https://img.shields.io/badge/EXPERIENCE-FRESHER-0284C7?style=for-the-badge&labelColor=020617" alt="Experience"/>
-<img src="https://img.shields.io/badge/BASED%20IN-PUNE%2C%20INDIA-0284C7?style=for-the-badge&labelColor=020617" alt="Location"/>
-<img src="https://img.shields.io/badge/FOCUS-DEVOPS%20%C2%B7%20CLOUD%20%C2%B7%20DEVELOPMENT-0284C7?style=for-the-badge&labelColor=020617" alt="Focus"/>
-
-<br/><br/>
-
-<a href="https://github.com/sankalp-1920"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a> <a href="mailto:bhagatsankalpb@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a> <img src="https://komarev.com/ghpvc/?username=sankalp-1920&style=flat-square&color=0284C7&label=PROFILE+VIEWS" alt="Profile views"/>
+[![GitHub](https://img.shields.io/badge/GitHub-sankalp--1920-181717?style=for-the-badge&logo=github)](https://github.com/sankalp-1920)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sankalpgbhagat/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhagatsankalpb@gmail.com)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:020617,50:00C6FF,100:020617" width="100%" alt=""/>
+---
 
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=1500&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=false&width=700&height=55&lines=ABOUT+ME" alt="About me"/>
-</div>
+## 👨‍💻 About Me
 
-<table>
-<tr>
-<td width="58%" valign="top">
+- 🎓 Currently pursuing **Master of Computer Applications (MCA)** at Dr. D. Y. Patil School of MCA, Varale.
+- ☕ Learning and building backend applications with **Java and Spring Boot**.
+- ⚛️ Developing user interfaces with **React, JavaScript, HTML, and CSS**.
+- ☁️ Exploring **AWS, Linux, Docker, Kubernetes, and Terraform**.
+- 🔄 Practicing CI/CD and automation with **Jenkins, Maven, and Shell Scripting**.
+- 🎯 Interested in entry-level opportunities in **Java Development, Backend Development, and DevOps**.
 
-Hello, I'm Sankalp Bhagat 👋
+## 🧰 Tech Stack
 
-I'm an aspiring DevOps Engineer based in Pune, India, with a strong interest in cloud computing, automation, software development, and modern DevOps technologies.
+### Programming & Development
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 
-I enjoy building applications, exploring cloud infrastructure, and learning how to automate software development and deployment workflows.
+### Database & Tools
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat&logo=oracle&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat&logo=hibernate&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
-☕ Java and Advanced Java
-🌐 Frontend development with HTML, CSS, JavaScript and React
-🗄️ Database management with Oracle SQL
-☁️ Cloud computing with AWS
-📦 Containerization with Docker
-☸️ Container orchestration with Kubernetes
-🏗️ Infrastructure as Code with Terraform
-🔄 CI/CD with Jenkins and Maven
-🛡️ Code quality analysis with SonarQube
+### DevOps & Cloud
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white)
 
-</td>
-<td width="42%" valign="top">
+## 🚀 Featured Projects
 
-bash
-$ whoami
-sankalp-bhagat
+### [RentEase – Rental Marketplace](https://github.com/sankalp-1920/RentEase)
+A full-stack rental marketplace project.
+- **Stack:** React, Java, Spring Boot, PostgreSQL
+- Explore the repository for implementation details, setup instructions, and current features.
 
-$ cat profile.yml
-name:       Sankalp Bhagat
-role:       DevOps Engineer
-location:   Pune, India
-experience: Fresher
+### [Shop Easy – React Project](https://github.com/sankalp-1920/Shop_Easy_React_Project)
+A frontend e-commerce project built with React.
+- **Stack:** React, JavaScript
+- Includes shopping-related UI and product browsing features.
 
-skills:
-  - Java
-  - React
-  - Oracle SQL
-  - AWS
-  - Docker
-  - Kubernetes
-  - Terraform
-  - Jenkins
-  - Maven
-  - SonarQube
+### [Job Tracker Application](https://github.com/sankalp-1920/Job_Tracker_Application)
+A Java project for organizing and tracking job applications.
+- **Stack:** Java
+- See the repository README for implemented functionality.
 
-
-
-
-</td>
-</tr>
-</table>
-
-[!TIP]
-Open to opportunities! Interested in entry-level DevOps, Cloud Engineering, and Java Developer roles. Always excited to learn new technologies, collaborate, and build real-world projects.
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:020617,50:00C6FF,100:020617" width="100%" alt=""/>
-
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=1500&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=false&width=700&height=55&lines=TECH+ARSENAL" alt="Technology arsenal"/>
-</div>
+## 📊 GitHub Overview
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,html,css,js,react,oracle,aws,docker,kubernetes,terraform,jenkins,maven,git,github&theme=dark&perline=7" alt="Technology skills"/>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sankalp-1920&show_icons=true&theme=tokyonight&hide_border=true)
 
-<br/><br/>
-
-	Domain	Technologies
-☕	Programming	Java, Advanced Java
-🌐	Frontend Development	HTML, CSS, JavaScript, React
-🗄️	Database	Oracle SQL
-☁️	Cloud & Infrastructure	AWS, Terraform
-📦	Containers & Orchestration	Docker, Kubernetes
-🔄	CI/CD & Build Tools	Jenkins, Maven, Git, GitHub
-🛡️	Code Quality	SonarQube
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sankalp-1920&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:020617,50:00C6FF,100:020617" width="100%" alt=""/>
+## 🤝 Connect With Me
 
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=1500&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=false&width=700&height=55&lines=FEATURED+PROJECTS" alt="Featured projects"/>
-</div>
+- **LinkedIn:** [linkedin.com/in/sankalpgbhagat](https://www.linkedin.com/in/sankalpgbhagat/)
+- **GitHub:** [github.com/sankalp-1920](https://github.com/sankalp-1920)
+- **Email:** [bhagatsankalpb@gmail.com](mailto:bhagatsankalpb@gmail.com)
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-📚 Library Management System
-
-A project focused on managing library operations and simplifying book management.
-
-Highlights
-
-Book management
-User management
-Book issue and return functionality
-Database integration
-
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-<img src="https://img.shields.io/badge/Oracle_SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle SQL"/>
-
-</td>
-<td width="50%" valign="top">
-
-💰 Rent Pay
-
-A rental payment management project designed to simplify rent-related records and payment tracking.
-
-Highlights
-
-Rent payment management
-Payment record tracking
-User-friendly interface
-Organized rental information
-
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-<img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML"/>
-<img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS"/>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-💼 Job Tracker
-
-An application concept for organizing job applications and tracking the job search process.
-
-Highlights
-
-Track job applications
-Manage application statuses
-Organize job opportunities
-Monitor application progress
-
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-
-</td>
-<td width="50%" valign="top">
-
-🚀 DevOps Learning Journey
-
-Exploring modern DevOps practices and cloud-native technologies through hands-on learning.
-
-Focus Areas
-
-AWS cloud infrastructure
-Docker containerization
-Kubernetes deployments
-Jenkins CI/CD pipelines
-Terraform automation
-SonarQube code quality
-
-<img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-
-</td>
-</tr>
-</table>
+---
 
 <div align="center">
 
-<a href="https://github.com/sankalp-1920?tab=repositories"><img src="https://img.shields.io/badge/Explore_My_Repositories_→-0284C7?style=for-the-badge&logo=github&logoColor=white&labelColor=020617" alt="Explore repositories"/></a>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:020617,50:00C6FF,100:020617" width="100%" alt=""/>
-
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=1500&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=false&width=700&height=55&lines=GITHUB+TROPHIES" alt="GitHub trophies"/>
-</div>
-
-<div align="center">
-
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-<img src="https://github-profile-trophy.vercel.app/?username=sankalp-1920&theme=discord&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=4" width="95%" alt="GitHub trophies"/>
-</a>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:020617,50:00C6FF,100:020617" width="100%" alt=""/>
-
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=1500&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=false&width=700&height=55&lines=GITHUB+ANALYTICS" alt="GitHub analytics"/>
-</div>
-
-<div align="center">
-
-<a href="https://github.com/sankalp-1920">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=sankalp-1920&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&count_private=true" alt="GitHub stats"/>
-</a>
-<a href="https://github.com/sankalp-1920">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sankalp-1920&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
-</a>
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=sankalp-1920&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:020617,50:00C6FF,100:020617" width="100%" alt=""/>
-
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=1500&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=false&width=700&height=55&lines=CONTRIBUTION+GRAPH" alt="Contribution graph"/>
-</div>
-
-<div align="center">
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=sankalp-1920&theme=tokyo-night&hide_border=true&area=true&custom_title=My%20Contribution%20Activity" alt="Contribution graph"/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:020617,50:00C6FF,100:020617" width="100%" alt=""/>
-
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=1500&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=false&width=700&height=55&lines=CONTRIBUTION+SNAKE" alt="Contribution snake"/>
-</div>
-
-<div align="center">
-
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sankalp-1920/sankalp-1920/output/github-contribution-grid-snake-dark.svg"/>
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sankalp-1920/sankalp-1920/output/github-contribution-grid-snake.svg"/>
-<img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/sankalp-1920/sankalp-1920/output/github-contribution-grid-snake.svg" width="100%"/>
-</picture>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:020617,50:00C6FF,100:020617" width="100%" alt=""/>
-
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=1500&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=false&width=700&height=55&lines=CURRENTLY+EXPLORING" alt="Currently exploring"/>
-</div>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Cloud-AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS"/>
-<img src="https://img.shields.io/badge/Containers-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-<img src="https://img.shields.io/badge/Orchestration-Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
-<img src="https://img.shields.io/badge/IaC-Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform"/>
-<img src="https://img.shields.io/badge/CI%2FCD-Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins"/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:020617,50:00C6FF,100:020617" width="100%" alt=""/>
-
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=1500&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=false&width=700&height=55&lines=LET'S+CONNECT" alt="Let's connect"/>
-</div>
-
-<div align="center">
-
-Interested in Java development, cloud infrastructure, automation, and DevOps? Let's connect!
-
-<br/>
-
-<a href="mailto:bhagatsankalpb@gmail.com"><img src="https://img.shields.io/badge/Email-Sankalp_Bhagat-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a> <a href="https://github.com/sankalp-1920"><img src="https://img.shields.io/badge/GitHub-sankalp--1920-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=16&duration=3000&pause=1500&color=38BDF8&center=true&vCenter=true&repeat=false&width=600&height=40&lines=Learn.+Build.+Automate.+Deploy." alt="Learn. Build. Automate. Deploy."/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:00C6FF,50:12306B,100:020617" width="100%" alt="Footer banner"/>
+*Learn • Build • Automate • Improve*
 
 </div>
