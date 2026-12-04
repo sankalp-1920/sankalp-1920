@@ -87,7 +87,7 @@ Interested in entry-level Java Development, Backend Development, Cloud, and DevO
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,html,css,js,react,spring,postgres,oracle,aws,docker,kubernetes,terraform,jenkins,maven,git,github,linux&theme=dark&perline=8" alt="Technology skills"/>
+<img src="https://skillicons.dev/icons?i=java,html,css,js,react,spring,postgres,aws,docker,kubernetes,terraform,jenkins,maven,git,github,linux&theme=dark&perline=8" alt="Technology skills"/>
 
 </div>
 
