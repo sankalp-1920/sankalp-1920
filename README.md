@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hi, I'm Sankalp Bhagat 👋
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0F172A,50:1D4ED8,100:06B6D4&section=header&text=SANKALP%20BHAGAT&fontSize=42&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" alt="Animated profile banner"/>
 
-### MCA Student | Java Full Stack Developer | DevOps Enthusiast
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=850&lines=MCA+Student;Java+Full+Stack+Developer;DevOps+%26+Cloud+Enthusiast;Building+%7C+Learning+%7C+Automating" alt="Animated introduction"/>
 
 Building web applications and learning to automate, deploy, and manage modern software systems.
 
@@ -14,6 +14,8 @@ Building web applications and learning to automate, deploy, and manage modern so
 
 ---
 
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:0F172A,50:06B6D4,100:0F172A" width="100%" alt=""/>
+
 ## 👨‍💻 About Me
 
 - 🎓 Currently pursuing **Master of Computer Applications (MCA)** at Dr. D. Y. Patil School of MCA, Varale.
@@ -22,6 +24,8 @@ Building web applications and learning to automate, deploy, and manage modern so
 - ☁️ Exploring **AWS, Linux, Docker, Kubernetes, and Terraform**.
 - 🔄 Practicing CI/CD and automation with **Jenkins, Maven, and Shell Scripting**.
 - 🎯 Interested in entry-level opportunities in **Java Development, Backend Development, and DevOps**.
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:0F172A,50:06B6D4,100:0F172A" width="100%" alt=""/>
 
 ## 🧰 Tech Stack
 
@@ -51,6 +55,8 @@ Building web applications and learning to automate, deploy, and manage modern so
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white)
 
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:0F172A,50:06B6D4,100:0F172A" width="100%" alt=""/>
+
 ## 🚀 Featured Projects
 
 ### [RentEase – Rental Marketplace](https://github.com/sankalp-1920/RentEase)
@@ -68,6 +74,8 @@ A Java project for organizing and tracking job applications.
 - **Stack:** Java
 - See the repository README for implemented functionality.
 
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:0F172A,50:06B6D4,100:0F172A" width="100%" alt=""/>
+
 ## 📊 GitHub Overview
 
 <div align="center">
@@ -75,6 +83,17 @@ A Java project for organizing and tracking job applications.
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sankalp-1920&show_icons=true&theme=tokyonight&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sankalp-1920&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:0F172A,50:06B6D4,100:0F172A" width="100%" alt=""/>
+
+## 🐍 Contribution Activity
+
+<div align="center">
+
+<!-- This animation appears after you configure the GitHub Actions workflow that generates the output SVG. -->
+<img src="https://raw.githubusercontent.com/sankalp-1920/sankalp-1920/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" width="100%"/>
 
 </div>
 
